@@ -1,16 +1,22 @@
-## Hi there 👋
+# Junior Noc
 
-<!--
-**jjuniornoc-rgb/jjuniornoc-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer and **Founder & Owner of [Sura Cloud](https://suracloud.dev)** — a cloud platform for deploying apps, bots, databases and services.
 
-Here are some ideas to get you started:
+I build backend systems, APIs, automation and the infrastructure behind them, with a focus on reliability, isolation and developer experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I build
+
+- **Cloud & deploy infrastructure** — containers, networking, storage, databases and billing
+- **APIs & backend services** in Go and TypeScript
+- **Bots & automation** for Discord, WhatsApp and Telegram
+- **Developer tools** — CLIs, SDKs and integrations
+
+## Stack
+
+- **Languages:** Go · TypeScript · JavaScript · SQL · Shell
+- **Backend:** REST APIs · PostgreSQL · Redis / Valkey · Stripe
+- **Infrastructure:** Docker · Linux · Cloudflare · Caddy · virtualization
+
+## Currently
+
+Building **Sura Cloud** from Brussels, Belgium.
