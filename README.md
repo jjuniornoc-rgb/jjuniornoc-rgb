@@ -1,22 +1,17 @@
 # Junior Noc
 
-Backend developer and **Founder & Owner of [Sura Cloud](https://suracloud.dev)** — a cloud platform for deploying apps, bots, databases and services.
+Backend developer in Brussels, building **[Sura Cloud](https://suracloud.dev)** — a platform for deploying apps, bots, databases and services.
 
-I build backend systems, APIs, automation and the infrastructure behind them, with a focus on reliability, isolation and developer experience.
+My work sits where product meets infrastructure: deploy pipelines, container isolation, networking, storage and billing, mostly in Go and TypeScript.
 
-## What I build
+## Selected public work
 
-- **Cloud & deploy infrastructure** — containers, networking, storage, databases and billing
-- **APIs & backend services** in Go and TypeScript
-- **Bots & automation** for Discord, WhatsApp and Telegram
-- **Developer tools** — CLIs, SDKs and integrations
+- **[docker-wireguard-killswitch](https://github.com/jjuniornoc-rgb/docker-wireguard-killswitch)** — Docker containers isolated behind a WireGuard sidecar, with tunnel-only DNS and an iptables kill switch
+- **[SnapClip](https://github.com/jjuniornoc-rgb/SnapClip)** — full-page screenshots with native auto-copy
+- **[snap-paste](https://github.com/jjuniornoc-rgb/snap-paste)** — privacy-first screenshot annotation, entirely in the browser
 
 ## Stack
 
-- **Languages:** Go · TypeScript · JavaScript · SQL · Shell
-- **Backend:** REST APIs · PostgreSQL · Redis / Valkey · Stripe
-- **Infrastructure:** Docker · Linux · Cloudflare · Caddy · virtualization
+Go · TypeScript · PostgreSQL · Redis · Docker · Linux · Cloudflare · Caddy
 
-## Currently
-
-Building **Sura Cloud** from Brussels, Belgium.
+Currently building Sura Cloud from Brussels, Belgium.
